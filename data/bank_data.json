@@ -1,0 +1,149 @@
+{
+  "name": "Мой банк",
+  "clients": [
+    {
+      "client_id": "C001",
+      "name": "Опилкина Мария Олеговна",
+      "accounts": [
+        "AC001",
+        "AC002",
+        "AC007"
+      ]
+    },
+    {
+      "client_id": "C002",
+      "name": "Горшин Даниил Андреевич",
+      "accounts": [
+        "AC003"
+      ]
+    },
+    {
+      "client_id": "C003",
+      "name": "Ивонов Михаил Георгиевич",
+      "accounts": [
+        "AC004",
+        "AC005",
+        "AC006"
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "account_id": "AC001",
+      "type": "base",
+      "owner": "Опилкина Мария Олеговна",
+      "balance": 4000.0,
+      "history": [
+        [
+          "deposit",
+          2000.0,
+          2000.0
+        ],
+        [
+          "deposit",
+          500.0,
+          2500.0
+        ],
+        [
+          "deposit",
+          1500.0,
+          4000.0
+        ]
+      ],
+      "is_closed": false
+    },
+    {
+      "account_id": "AC002",
+      "type": "credit",
+      "owner": "Опилкина Мария Олеговна",
+      "balance": 3500.0,
+      "history": [
+        [
+          "deposit",
+          5000.0,
+          5000.0
+        ],
+        [
+          "withdraw",
+          1500.0,
+          3500.0
+        ]
+      ],
+      "is_closed": false,
+      "credit_limit": 100000.0
+    },
+    {
+      "account_id": "AC003",
+      "type": "savings",
+      "owner": "Горшин Даниил Андреевич",
+      "balance": 10900.0,
+      "history": [
+        [
+          "deposit",
+          10000.0,
+          10000.0
+        ],
+        [
+          "deposit",
+          900.0,
+          10900.0
+        ]
+      ],
+      "is_closed": false,
+      "withdrawal_limit": 50000.0
+    },
+    {
+      "account_id": "AC004",
+      "type": "base",
+      "owner": "Ивонов Михаил Георгиевич",
+      "balance": 1000.0,
+      "history": [
+        [
+          "deposit",
+          1000.0,
+          1000.0
+        ]
+      ],
+      "is_closed": false
+    },
+    {
+      "account_id": "AC005",
+      "type": "savings",
+      "owner": "Ивонов Михаил Георгиевич",
+      "balance": 5000.0,
+      "history": [
+        [
+          "deposit",
+          5000.0,
+          5000.0
+        ]
+      ],
+      "is_closed": false,
+      "withdrawal_limit": 50000.0
+    },
+    {
+      "account_id": "AC006",
+      "type": "credit",
+      "owner": "Ивонов Михаил Георгиевич",
+      "balance": 12000.0,
+      "history": [
+        [
+          "deposit",
+          12000.0,
+          12000.0
+        ]
+      ],
+      "is_closed": false,
+      "credit_limit": 100000.0
+    },
+    {
+      "account_id": "AC007",
+      "type": "credit",
+      "owner": "Опилкина Мария Олеговна",
+      "balance": 0.0,
+      "history": [],
+      "is_closed": false,
+      "credit_limit": 100000.0
+    }
+  ]
+}
